@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>ZJUT AI 宣传部 · 素材</title>
+<title>ZJUT AI 宣传部 · 素材与版式</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/logo-icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -36,6 +36,8 @@
     line-height:1.32;letter-spacing:-.025em;font-weight:600;
   }
   .sub{margin:0 0 30px;max-width:470px;font-size:15px;color:var(--ink-2)}
+  h2{margin:20px 0 10px;font-size:22px;line-height:1.4;letter-spacing:-.02em;font-weight:600}
+  .sep{border:0;border-top:1px solid var(--line);margin:46px 0 0}
 
   /* 提示词代码块 */
   .prompt{
@@ -148,6 +150,24 @@ https://github.com/Ljh15224052032/zjutai-brand
 
     <p class="hint">粘给 AI 就行，它会自己去仓库里读。</p>
 
+    <hr class="sep">
+
+    <div class="who"><span class="mark"></span>公众号版式</div>
+    <h2>排版，用这套黑白报版。</h2>
+    <p class="sub">协会公众号的固定版式：模板、规范和成品样例，都在同一个仓库里。</p>
+
+    <pre class="prompt" id="stylePrompt">写 ZJUT AI 协会公众号推文，版式用仓库里的黑白报版：
+https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat
+
+动手前先读 wechat/README.md 和 wechat/template.html，照 wechat/example.html 的模块填内容；logo 按仓库 README.md 取。
+只用黑白灰，不要套用其他配色模板，不要改字号和结构。</pre>
+
+    <div class="act">
+      <button class="btn-main" id="copyStyleBtn">复制版式提示词</button>
+      <a class="repo" href="/wechat.html">看版式预览</a>
+      <a class="repo" href="https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat" target="_blank" rel="noopener">打开模板</a>
+    </div>
+
     <button class="btn-quiet" id="editBtn">想改这个站</button>
   </div>
 </main>
@@ -237,6 +257,7 @@ https://github.com/Ljh15224052032/zjutai-brand
   }
 
   bindCopy(document.getElementById('copyBtn'), 'prompt', '复制提示词');
+  bindCopy(document.getElementById('copyStyleBtn'), 'stylePrompt', '复制版式提示词');
   bindCopy(document.getElementById('editCopyBtn'), 'editPrompt', '复制这段提示词');
 
   /* ---- 弹窗 ---- */
