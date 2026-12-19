@@ -168,6 +168,25 @@ https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat
       <a class="repo" href="https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat" target="_blank" rel="noopener">打开模板</a>
     </div>
 
+    <hr class="sep">
+
+    <div class="who"><span class="mark"></span>照片水印</div>
+    <h2>现场照片，左下角统一打标。</h2>
+    <p class="sub">像相机水印一样，在照片左下角放白 logo 和「浙江工业大学人工智能协会」，标出品归属。只加标，不改照片颜色，不写时间。</p>
+
+    <pre class="prompt" id="watermarkPrompt">给这组 ZJUT AI 协会的活动照片打水印，用仓库里的工作流：
+https://github.com/Ljh15224052032/zjutai-brand/tree/main/watermark
+
+先读 watermark/README.md，用 watermark/watermark.py 处理：
+python watermark.py &lt;照片目录&gt; -o &lt;输出目录&gt;
+
+左下角放白版 logo + 「浙江工业大学人工智能协会」，字号和边距按脚本默认；保持照片原色，不加时间。</pre>
+
+    <div class="act">
+      <button class="btn-main" id="copyWatermarkBtn">复制水印提示词</button>
+      <a class="repo" href="https://github.com/Ljh15224052032/zjutai-brand/tree/main/watermark" target="_blank" rel="noopener">打开工作流</a>
+    </div>
+
     <button class="btn-quiet" id="editBtn">想改这个站</button>
   </div>
 </main>
@@ -258,6 +277,7 @@ https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat
 
   bindCopy(document.getElementById('copyBtn'), 'prompt', '复制提示词');
   bindCopy(document.getElementById('copyStyleBtn'), 'stylePrompt', '复制版式提示词');
+  bindCopy(document.getElementById('copyWatermarkBtn'), 'watermarkPrompt', '复制水印提示词');
   bindCopy(document.getElementById('editCopyBtn'), 'editPrompt', '复制这段提示词');
 
   /* ---- 弹窗 ---- */
