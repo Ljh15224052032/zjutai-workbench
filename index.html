@@ -171,16 +171,16 @@ https://github.com/Ljh15224052032/zjutai-brand/tree/main/wechat
     <hr class="sep">
 
     <div class="who"><span class="mark"></span>照片水印</div>
-    <h2>现场照片，加白框和署名条。</h2>
-    <p class="sub">像相纸一样给照片套个白框，底部白带放协会官方横版 logo——不挡画面、不改照片颜色、不写时间。</p>
+    <h2>现场照片，底部留一条白底。</h2>
+    <p class="sub">徕卡 15U 式底栏：照片原幅铺满，只在下方白底居中放协会官方横版 logo 与日期地点——不挡画面、不改照片颜色、不写拍摄时间。</p>
 
-    <pre class="prompt" id="watermarkPrompt">给这组 ZJUT AI 协会的活动照片加水印卡片，用仓库里的工作流：
+    <pre class="prompt" id="watermarkPrompt">给这组 ZJUT AI 协会的活动照片加水印底栏，用仓库里的工作流：
 https://github.com/Ljh15224052032/zjutai-brand/tree/main/watermark
 
 先读 watermark/README.md，用 watermark/watermark.py 处理：
 python watermark.py &lt;照片目录&gt; -o &lt;输出目录&gt;
 
-默认白框 + 底部白带官方横版深色 logo（自带品牌字体，不用手动打字）；保持照片原色，不加时间。</pre>
+默认：照片原幅铺满、不加侧边顶边白框；下方接白色留白区，居中放官方横版深色 logo 和一行极小日期地点。保持照片原色，不加时间。</pre>
 
     <div class="act">
       <button class="btn-main" id="copyWatermarkBtn">复制水印提示词</button>
